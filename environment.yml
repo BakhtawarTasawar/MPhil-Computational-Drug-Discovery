@@ -1,0 +1,41 @@
+# Note: Package versions were largely unpinned in the original Google Colab workflow,
+# so this file provides a compatible baseline rather than a locked reproducible build.
+name: mphil-antibiotic-qsar
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+
+  # Notebook execution
+  - jupyter
+  - ipykernel
+
+  # Core data & scientific computing (Notebooks 01-08)
+  - pandas
+  - numpy
+  - scipy
+  - requests
+  - joblib
+  - tqdm
+  - openpyxl
+
+  # Machine learning & evaluation (Notebooks 02, 04, 05, 08)
+  # scikit-learn >= 1.2 required for CalibratedClassifierCV(estimator=...) in Notebook 05
+  - scikit-learn>=1.2
+  - xgboost
+  - imbalanced-learn
+
+  # Dimensionality reduction & visualization (Notebooks 02, 04, 05, 06)
+  - matplotlib
+  - seaborn
+  - adjusttext
+  - umap-learn
+
+  # Cheminformatics (Notebooks 03, 06, 07)
+  - rdkit
+
+  - pip
+  - pip:
+      # Archival original notebook only (Cells 19-20; not used in Notebooks 01-08)
+      - chembl_webresource_client

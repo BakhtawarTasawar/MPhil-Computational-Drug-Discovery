@@ -1,0 +1,36 @@
+# Note: Most package versions were unpinned in the original Google Colab workflow,
+# so installing these dependencies does not guarantee exact environment reproducibility.
+# Archival Colab outputs recorded Python 3.11, rdkit==2025.3.5, and numpy==2.0.2.
+
+# --- Notebook Execution ---
+jupyter
+ipykernel
+
+# --- Core Data & Scientific Computing (Notebooks 01-08) ---
+pandas
+numpy
+scipy
+requests
+joblib
+tqdm
+openpyxl
+
+# --- Machine Learning & Evaluation (Notebooks 02, 04, 05, 08) ---
+# scikit-learn >= 1.2 is required for CalibratedClassifierCV(estimator=...) in Notebook 05
+scikit-learn>=1.2
+xgboost
+imbalanced-learn
+
+# --- Dimensionality Reduction & Visualization (Notebooks 02, 04, 05, 06) ---
+matplotlib
+seaborn
+adjustText
+umap-learn
+
+# --- Cheminformatics (Notebooks 03, 06, 07) ---
+# Note: Notebook 07 contains `!pip install -q rdkit-pypi` (deprecated); use `rdkit`.
+rdkit
+
+# --- Archival Original Notebook Only (Not used in Notebooks 01-08) ---
+# Used in archive/bakhtawar_bs_antibiotic_updated_LOOCV (1).ipynb (Cells 19-20)
+chembl_webresource_client

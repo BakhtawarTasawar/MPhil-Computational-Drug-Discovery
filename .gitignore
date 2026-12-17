@@ -1,0 +1,76 @@
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual & Conda Environments
+.venv/
+venv/
+env/
+.conda/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Large Raw Downloads & External Tool Binaries
+ligands_sdf/
+targets_pdb/
+PaDEL-Descriptor/
+padel.zip
+*.zip
+
+# Generated Intermediate Files
+ligands_only.smi
+qsar_input_smiles.smi
+padel_descriptors.csv
+padel_descriptors_named.csv
+novel_compounds_descriptors.csv
+
+# Private / Local Working Copies (review before tracking)
+data/raw/*
+!data/raw/.gitkeep
+data/external/*
+!data/external/.gitkeep
+# Generated notebook outputs
+notebooks/outputs/
+results/*/*
+!results/*/.gitkeep
+
+# Local data and temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Model artifacts
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Private research dataset
+/AB_features_PBPs.xlsx
+
+# Generated clustering results
+notebooks/clustering_outputs/
+
+# Local archives and backup copies (not for GitHub)
+/archive/
+/original_notebooks_backup/
+/github_notebooks/
